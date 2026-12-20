@@ -8,8 +8,8 @@
     nixpkgs-5d.url = "github:NixOS/nixpkgs/5845f98838c97f955775009bea141c8e442b692c";
     nixpkgs-7d.url = "github:NixOS/nixpkgs/5845f98838c97f955775009bea141c8e442b692c";
     nixpkgs-14d.url = "github:NixOS/nixpkgs/0239e8531fa85b5e6c75eb4bac462c20a9aae230";
-    nixpkgs-30d.url = "github:NixOS/nixpkgs/e21fec321d73511849707a7585e4ea155ee4bf40";
-    nixpkgs-60d.url = "github:NixOS/nixpkgs/e513db7b0a65def6f6e17bb55195dfe510871944";
+    nixpkgs-30d.url = "github:NixOS/nixpkgs/19cfded70b91ca0981373973c5b1efffdd4d6647";
+    nixpkgs-60d.url = "github:NixOS/nixpkgs/5adc50831c259f87faeb09ddf930d43597197473";
   };
 
   outputs = inputs: {
