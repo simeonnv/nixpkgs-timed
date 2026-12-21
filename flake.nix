@@ -8,7 +8,7 @@
     nixpkgs-5d.url = "github:NixOS/nixpkgs/898d20eb25585b8c1943adfe41b3da52a14f4575";
     nixpkgs-7d.url = "github:NixOS/nixpkgs/5845f98838c97f955775009bea141c8e442b692c";
     nixpkgs-14d.url = "github:NixOS/nixpkgs/0239e8531fa85b5e6c75eb4bac462c20a9aae230";
-    nixpkgs-30d.url = "github:NixOS/nixpkgs/b758f1622588b4d5ce019971748a68be80e5943c";
+    nixpkgs-30d.url = "github:NixOS/nixpkgs/9996594bd38077de6a018ec17453ba3d99182787";
     nixpkgs-60d.url = "github:NixOS/nixpkgs/5adc50831c259f87faeb09ddf930d43597197473";
   };
 
